@@ -21,7 +21,7 @@ app.config["JWT_SECRET_KEY"] = "asdfghjkl"
 app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(days=1)  # token valid for 1 day
 jwt = JWTManager(app)
 
-DB_PATH = os.environ.get("DB_PATH", "/data/books.db")
+DB_PATH = os.environ.get("DB_PATH", "./data/books.db")
 
 
 def get_db():
